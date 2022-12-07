@@ -1,4 +1,5 @@
-## root
+### root
+Folder Structure under the root.   
 <img width="257" alt="image" src="https://user-images.githubusercontent.com/75295915/206093295-436a0cc9-6359-4265-9cc4-70e76efc94e7.png">
 
 **`__mocks__`**  
@@ -33,7 +34,8 @@ Absoulte path configuration is added.
 This is for vite configuration.   
 Absoulte path configuration is added.
 
-## src
+### src
+Folder Structure under the src.   
 <img width="263" alt="image" src="https://user-images.githubusercontent.com/75295915/206093382-bfb3d55b-b147-4533-bb9c-1144cf3ef0f9.png">
 
 **`src/components`**  
